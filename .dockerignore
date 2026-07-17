@@ -1,0 +1,3 @@
+# Excludes content in these files from images
+.env
+node_modules
